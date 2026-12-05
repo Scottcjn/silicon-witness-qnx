@@ -1,0 +1,24 @@
+{
+  "tool": "silicon-witness-profile",
+  "version": "0.3.0",
+  "identity": {
+    "cycles_per_sec": 3793035090,
+    "cpus": 8,
+    "cpu_brand": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics"
+  },
+  "cache_tone_ns": {
+    "4": 1.233,
+    "16": 1.233,
+    "32": 0.844,
+    "64": 1.936,
+    "256": 2.636,
+    "512": 3.461,
+    "1024": 4.941,
+    "4096": 10.108,
+    "16384": 40.547,
+    "65536": 98.719
+  },
+  "drift_mean_ppm": 22.791,
+  "enrolled_from": 3,
+  "enrolled_judgement": "VIRTUAL"
+}

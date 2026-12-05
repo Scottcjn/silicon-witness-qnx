@@ -1,0 +1,17 @@
+{
+  "match": true,
+  "mismatches": [],
+  "cache_geomean_ratio": 0.97,
+  "judge": {
+    "verdict": "VIRTUAL",
+    "hard_evidence": [
+      "cpuid hypervisor bit set (vendor 'KVMKVMKVM')",
+      "virtual network hardware: mac_oui:vtnet0:qemu_kvm",
+      "virtual network hardware: ifname:vtnet0"
+    ],
+    "advisory": [],
+    "notes": [
+      "timing thresholds not calibrated: timer_successive_diff_us_max, insn_spikes_max"
+    ]
+  }
+}

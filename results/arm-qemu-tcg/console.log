@@ -1,0 +1,76 @@
+MMU: 16-bit ASID 44-bit PA TCR_EL1=00000014b5183519
+GICv2: 288 interrupts
+GICv2: routing SPIs to gic cpu 0
+cpu0: MPIDR=0000000080000000
+cpu0: MIDR=411fd070 Cortex-A57 r1p0
+cpu0: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu0: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu0: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu0: L1 Icache 48K linesz=64 set/way=256/3
+cpu0: L1 Dcache 32K linesz=64 set/way=128/4
+cpu0: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu0: GICv2 cpu interface 0
+Loading IFS...done
+cpu1: MPIDR=0000000080000001
+cpu1: MIDR=411fd070 Cortex-A57 r1p0
+cpu1: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu1: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu1: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu1: L1 Icache 48K linesz=64 set/way=256/3
+cpu1: L1 Dcache 32K linesz=64 set/way=128/4
+cpu1: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu1: GICv2 cpu interface 1
+cpu2: MPIDR=0000000080000002
+cpu2: MIDR=411fd070 Cortex-A57 r1p0
+cpu2: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu2: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu2: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu2: L1 Icache 48K linesz=64 set/way=256/3
+cpu2: L1 Dcache 32K linesz=64 set/way=128/4
+cpu2: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu2: GICv2 cpu interface 2
+cpu3: MPIDR=0000000080000003
+cpu3: MIDR=411fd070 Cortex-A57 r1p0
+cpu3: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu3: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu3: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu3: L1 Icache 48K linesz=64 set/way=256/3
+cpu3: L1 Dcache 32K linesz=64 set/way=128/4
+cpu3: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu3: GICv2 cpu interface 3
+
+System page at phys:0000000040421000 user:ffffff8040207000 kern:ffffff8040204000
+Starting next program at vffffff80600604d0
+syspage::hypinfo::flags=0x00000000
+SW-BEGIN-INFO
+QNX localhost 8.0.0 2026/10/30-09:09:47EDT QEMU_virt_(emulated) aarch64le
+CPU:AARCH64 Release:8.0.0  FreeMem:1004MB/1024MB BootTime:Jan 01 00:00:00 GMT 1970
+Processes: 5, Threads: 37
+Processor1: 1092604016 Cortex-A57 0MHz FPU 
+Processor2: 1092604016 Cortex-A57 0MHz FPU 
+Processor3: 1092604016 Cortex-A57 0MHz FPU 
+Processor4: 1092604016 Cortex-A57 0MHz FPU 
+SW-END-INFO
+SW-BEGIN-RUN-1
+{"tool":"silicon-witness","version":"0.4.1","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.142,"successive_diff_us":19.521,"lateness":{"unit":"us","median":141.520,"p99":234.608,"max":873.552,"mean":148.446,"cv":0.221798}},"insn_jitter":{"spikes_over_10x_median":5,"block":{"unit":"ns","median":2112.000,"p99":2672.000,"max":43376.000,"mean":2183.326,"cv":0.351609}},"clock_drift":{"mean_ppm":248.491,"sd_ppm":498.070},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.658,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.01},{"kb":16,"ns":4.657,"core_mhz":2360.7,"clock_spread":0.002,"cycles":10.99},{"kb":32,"ns":4.913,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.61},{"kb":64,"ns":7.137,"core_mhz":2363.4,"clock_spread":0.000,"cycles":16.87},{"kb":256,"ns":8.649,"core_mhz":2363.4,"clock_spread":0.000,"cycles":20.44},{"kb":512,"ns":9.069,"core_mhz":2362.5,"clock_spread":0.000,"cycles":21.43},{"kb":1024,"ns":10.502,"core_mhz":2363.4,"clock_spread":0.000,"cycles":24.82},{"kb":4096,"ns":24.009,"core_mhz":2451.7,"clock_spread":0.072,"cycles":58.86},{"kb":16384,"ns":174.756,"core_mhz":3128.8,"clock_spread":0.377,"cycles":546.78},{"kb":65536,"ns":283.318,"core_mhz":3718.0,"clock_spread":0.000,"cycles":1053.39}]}}
+SW-END-RUN-1 rc=0
+SW-BEGIN-RUN-2
+{"tool":"silicon-witness","version":"0.4.1","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.396,"successive_diff_us":23.454,"lateness":{"unit":"us","median":395.680,"p99":519.792,"max":957.712,"mean":404.889,"cv":0.103478}},"insn_jitter":{"spikes_over_10x_median":22,"block":{"unit":"ns","median":656.000,"p99":1024.000,"max":42800.000,"mean":681.785,"cv":0.663393}},"clock_drift":{"mean_ppm":149.205,"sd_ppm":224.149},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.680,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.06},{"kb":16,"ns":4.642,"core_mhz":2363.4,"clock_spread":0.000,"cycles":10.97},{"kb":32,"ns":4.882,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.54},{"kb":64,"ns":7.075,"core_mhz":2363.8,"clock_spread":0.000,"cycles":16.72},{"kb":256,"ns":8.644,"core_mhz":2363.4,"clock_spread":0.000,"cycles":20.43},{"kb":512,"ns":8.827,"core_mhz":2363.8,"clock_spread":0.000,"cycles":20.87},{"kb":1024,"ns":10.346,"core_mhz":2362.5,"clock_spread":0.000,"cycles":24.44},{"kb":4096,"ns":23.675,"core_mhz":2423.0,"clock_spread":0.049,"cycles":57.37},{"kb":16384,"ns":182.093,"core_mhz":3109.5,"clock_spread":0.391,"cycles":566.22},{"kb":65536,"ns":287.555,"core_mhz":3716.9,"clock_spread":0.001,"cycles":1068.82}]}}
+SW-END-RUN-2 rc=0
+SW-BEGIN-RUN-3
+{"tool":"silicon-witness","version":"0.4.1","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.572,"successive_diff_us":39.618,"lateness":{"unit":"us","median":572.256,"p99":855.744,"max":1370.944,"mean":581.350,"cv":0.109385}},"insn_jitter":{"spikes_over_10x_median":27,"block":{"unit":"ns","median":416.000,"p99":752.000,"max":53968.000,"mean":458.604,"cv":1.831637}},"clock_drift":{"mean_ppm":126.213,"sd_ppm":136.699},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":2.951,"core_mhz":3635.6,"clock_spread":0.045,"cycles":10.73},{"kb":16,"ns":2.978,"core_mhz":3631.5,"clock_spread":0.046,"cycles":10.82},{"kb":32,"ns":3.182,"core_mhz":3718.0,"clock_spread":0.000,"cycles":11.83},{"kb":64,"ns":4.653,"core_mhz":3654.0,"clock_spread":0.036,"cycles":17.00},{"kb":256,"ns":5.547,"core_mhz":3662.2,"clock_spread":0.030,"cycles":20.32},{"kb":512,"ns":5.672,"core_mhz":3665.3,"clock_spread":0.026,"cycles":20.79},{"kb":1024,"ns":107.603,"core_mhz":3718.0,"clock_spread":0.000,"cycles":400.07},{"kb":4096,"ns":220.935,"core_mhz":3716.9,"clock_spread":0.001,"cycles":821.20},{"kb":16384,"ns":270.754,"core_mhz":3718.0,"clock_spread":0.000,"cycles":1006.67},{"kb":65536,"ns":295.594,"core_mhz":3715.8,"clock_spread":0.000,"cycles":1098.37}]}}
+SW-END-RUN-3 rc=0
+SW-BEGIN-WITNESSD
+nr--------  1 0 0 0 1970-01-01 00:00 /dev/silicon-witness
+SW-BEGIN-SERVED
+{"tool":"silicon-witness","version":"0.4.1","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.269,"successive_diff_us":33.857,"lateness":{"unit":"us","median":269.200,"p99":438.480,"max":1003.520,"mean":277.810,"cv":0.169298}},"insn_jitter":{"spikes_over_10x_median":12,"block":{"unit":"ns","median":1408.000,"p99":4208.000,"max":53632.000,"mean":1514.148,"cv":0.642981}},"clock_drift":{"mean_ppm":173.964,"sd_ppm":242.997},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":3.382,"core_mhz":3262.0,"clock_spread":0.007,"cycles":11.03},{"kb":16,"ns":3.316,"core_mhz":3291.5,"clock_spread":0.019,"cycles":10.91},{"kb":32,"ns":3.397,"core_mhz":3339.7,"clock_spread":0.010,"cycles":11.34},{"kb":64,"ns":4.915,"core_mhz":3427.1,"clock_spread":0.026,"cycles":16.84},{"kb":256,"ns":5.790,"core_mhz":2941.7,"clock_spread":0.427,"cycles":17.03},{"kb":512,"ns":5.897,"core_mhz":3617.5,"clock_spread":0.027,"cycles":21.33},{"kb":1024,"ns":7.162,"core_mhz":3694.0,"clock_spread":0.013,"cycles":26.46},{"kb":4096,"ns":16.533,"core_mhz":3718.0,"clock_spread":0.000,"cycles":61.47},{"kb":16384,"ns":213.410,"core_mhz":3718.0,"clock_spread":0.000,"cycles":793.46},{"kb":65536,"ns":254.927,"core_mhz":3718.0,"clock_spread":0.000,"cycles":947.82}]}}
+SW-END-SERVED rc=0
+SW-BEGIN-SERVED2
+{"tool":"silicon-witness","version":"0.4.1","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.410,"successive_diff_us":21.161,"lateness":{"unit":"us","median":410.368,"p99":518.272,"max":847.696,"mean":417.355,"cv":0.068007}},"insn_jitter":{"spikes_over_10x_median":23,"block":{"unit":"ns","median":656.000,"p99":1088.000,"max":57520.000,"mean":684.278,"cv":0.796731}},"clock_drift":{"mean_ppm":148.651,"sd_ppm":236.955},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.685,"core_mhz":2363.8,"clock_spread":0.000,"cycles":11.07},{"kb":16,"ns":4.680,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.06},{"kb":32,"ns":4.992,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.80},{"kb":64,"ns":7.140,"core_mhz":2363.4,"clock_spread":0.000,"cycles":16.87},{"kb":256,"ns":8.650,"core_mhz":2363.8,"clock_spread":0.000,"cycles":20.45},{"kb":512,"ns":8.972,"core_mhz":2363.8,"clock_spread":0.000,"cycles":21.21},{"kb":1024,"ns":10.449,"core_mhz":2362.9,"clock_spread":0.001,"cycles":24.69},{"kb":4096,"ns":211.479,"core_mhz":3040.5,"clock_spread":0.446,"cycles":643.00},{"kb":16384,"ns":262.370,"core_mhz":3718.0,"clock_spread":0.000,"cycles":975.50},{"kb":65536,"ns":287.141,"core_mhz":2921.6,"clock_spread":0.545,"cycles":838.90}]}}
+SW-END-SERVED2 rc=0
+witnessd: serving /dev/silicon-witness
+witnessd: measured for pid 61446: 43.641..55.509 s (ok)
+witnessd: measured for pid 69638: 55.538..70.966 s (ok)
+SW-END-WITNESSD
+SW-ALL-DONE
+# 

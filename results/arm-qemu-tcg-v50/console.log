@@ -1,0 +1,76 @@
+MMU: 16-bit ASID 44-bit PA TCR_EL1=00000014b5183519
+GICv2: 288 interrupts
+GICv2: routing SPIs to gic cpu 0
+cpu0: MPIDR=0000000080000000
+cpu0: MIDR=411fd070 Cortex-A57 r1p0
+cpu0: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu0: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu0: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu0: L1 Icache 48K linesz=64 set/way=256/3
+cpu0: L1 Dcache 32K linesz=64 set/way=128/4
+cpu0: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu0: GICv2 cpu interface 0
+Loading IFS...done
+cpu1: MPIDR=0000000080000001
+cpu1: MIDR=411fd070 Cortex-A57 r1p0
+cpu1: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu1: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu1: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu1: L1 Icache 48K linesz=64 set/way=256/3
+cpu1: L1 Dcache 32K linesz=64 set/way=128/4
+cpu1: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu1: GICv2 cpu interface 1
+cpu2: MPIDR=0000000080000002
+cpu2: MIDR=411fd070 Cortex-A57 r1p0
+cpu2: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu2: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu2: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu2: L1 Icache 48K linesz=64 set/way=256/3
+cpu2: L1 Dcache 32K linesz=64 set/way=128/4
+cpu2: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu2: GICv2 cpu interface 2
+cpu3: MPIDR=0000000080000003
+cpu3: MIDR=411fd070 Cortex-A57 r1p0
+cpu3: DCZID_EL0=0x0000000000000004 (64 bytes)
+cpu3: CWG=4 ERG=4 Dminline=4 Iminline=4 PIPT
+cpu3: CLIDR=0x000000000a200023 LoUU=1 LoC=2 LoUIS=1
+cpu3: L1 Icache 48K linesz=64 set/way=256/3
+cpu3: L1 Dcache 32K linesz=64 set/way=128/4
+cpu3: L2 Unified 2048K linesz=64 set/way=2048/16
+cpu3: GICv2 cpu interface 3
+
+System page at phys:000000004042d000 user:ffffff8040207000 kern:ffffff8040204000
+Starting next program at vffffff80600604d0
+syspage::hypinfo::flags=0x00000000
+SW-BEGIN-INFO
+QNX localhost 8.0.0 2026/10/30-09:09:47EDT QEMU_virt_(emulated) aarch64le
+CPU:AARCH64 Release:8.0.0  FreeMem:1004MB/1024MB BootTime:Jan 01 00:00:00 GMT 1970
+Processes: 5, Threads: 37
+Processor1: 1092604016 Cortex-A57 0MHz FPU 
+Processor2: 1092604016 Cortex-A57 0MHz FPU 
+Processor3: 1092604016 Cortex-A57 0MHz FPU 
+Processor4: 1092604016 Cortex-A57 0MHz FPU 
+SW-END-INFO
+SW-BEGIN-RUN-1
+{"tool":"silicon-witness","version":"0.5.0","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.759,"successive_diff_us":24.822,"lateness":{"unit":"us","median":758.944,"p99":855.408,"max":1269.648,"mean":764.236,"cv":0.055166}},"insn_jitter":{"spikes_over_10x_median":3,"block":{"unit":"ns","median":2112.000,"p99":2624.000,"max":45024.000,"mean":2107.094,"cv":0.343036}},"clock_drift":{"mean_ppm":199.225,"sd_ppm":275.964},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.656,"core_mhz":2362.9,"clock_spread":0.000,"cycles":11.00},{"kb":16,"ns":4.648,"core_mhz":2363.8,"clock_spread":0.000,"cycles":10.99},{"kb":32,"ns":4.860,"core_mhz":2362.9,"clock_spread":0.001,"cycles":11.48},{"kb":64,"ns":7.060,"core_mhz":2362.9,"clock_spread":0.000,"cycles":16.68},{"kb":256,"ns":8.652,"core_mhz":2363.8,"clock_spread":0.000,"cycles":20.45},{"kb":512,"ns":8.856,"core_mhz":2363.8,"clock_spread":0.000,"cycles":20.93},{"kb":1024,"ns":10.220,"core_mhz":2362.9,"clock_spread":0.000,"cycles":24.15},{"kb":4096,"ns":24.646,"core_mhz":2452.2,"clock_spread":0.072,"cycles":60.44},{"kb":16384,"ns":186.668,"core_mhz":3129.3,"clock_spread":0.376,"cycles":584.15},{"kb":65536,"ns":247.235,"core_mhz":3716.9,"clock_spread":0.001,"cycles":918.95}]},"insn_mix":{"unit":"ns_per_op","estimator":"min_of_8","add":0.2824,"mul":0.8056,"fadd":3.8792,"fmul":3.8472,"fdiv":5.6016}}
+SW-END-RUN-1 rc=0
+SW-BEGIN-RUN-2
+{"tool":"silicon-witness","version":"0.5.0","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.375,"successive_diff_us":20.244,"lateness":{"unit":"us","median":375.376,"p99":495.296,"max":762.656,"mean":382.601,"cv":0.082138}},"insn_jitter":{"spikes_over_10x_median":25,"block":{"unit":"ns","median":656.000,"p99":1248.000,"max":65008.000,"mean":706.361,"cv":0.903074}},"clock_drift":{"mean_ppm":150.112,"sd_ppm":339.276},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.641,"core_mhz":2363.4,"clock_spread":0.000,"cycles":10.97},{"kb":16,"ns":4.665,"core_mhz":2362.9,"clock_spread":0.000,"cycles":11.02},{"kb":32,"ns":4.924,"core_mhz":2363.4,"clock_spread":0.000,"cycles":11.64},{"kb":64,"ns":7.063,"core_mhz":2362.9,"clock_spread":0.000,"cycles":16.69},{"kb":256,"ns":8.563,"core_mhz":2363.8,"clock_spread":0.000,"cycles":20.24},{"kb":512,"ns":8.894,"core_mhz":2362.5,"clock_spread":0.000,"cycles":21.01},{"kb":1024,"ns":10.473,"core_mhz":2363.4,"clock_spread":0.000,"cycles":24.75},{"kb":4096,"ns":24.050,"core_mhz":2462.1,"clock_spread":0.080,"cycles":59.22},{"kb":16384,"ns":187.641,"core_mhz":3139.2,"clock_spread":0.369,"cycles":589.05},{"kb":65536,"ns":253.250,"core_mhz":3716.9,"clock_spread":0.001,"cycles":941.31}]},"insn_mix":{"unit":"ns_per_op","estimator":"min_of_8","add":0.2824,"mul":0.8048,"fadd":3.7960,"fmul":3.8016,"fdiv":5.5952}}
+SW-END-RUN-2 rc=0
+SW-BEGIN-RUN-3
+{"tool":"silicon-witness","version":"0.5.0","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.621,"successive_diff_us":21.609,"lateness":{"unit":"us","median":620.912,"p99":728.944,"max":1156.912,"mean":627.146,"cv":0.057554}},"insn_jitter":{"spikes_over_10x_median":33,"block":{"unit":"ns","median":656.000,"p99":2896.000,"max":90000.000,"mean":769.886,"cv":1.799390}},"clock_drift":{"mean_ppm":96.720,"sd_ppm":48.831},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.663,"core_mhz":2363.8,"clock_spread":0.000,"cycles":11.02},{"kb":16,"ns":4.774,"core_mhz":2363.8,"clock_spread":0.000,"cycles":11.29},{"kb":32,"ns":4.917,"core_mhz":2362.9,"clock_spread":0.000,"cycles":11.62},{"kb":64,"ns":7.151,"core_mhz":2362.9,"clock_spread":0.000,"cycles":16.90},{"kb":256,"ns":8.573,"core_mhz":2362.9,"clock_spread":0.000,"cycles":20.26},{"kb":512,"ns":8.940,"core_mhz":2363.4,"clock_spread":0.000,"cycles":21.13},{"kb":1024,"ns":10.356,"core_mhz":2363.4,"clock_spread":0.000,"cycles":24.48},{"kb":4096,"ns":24.154,"core_mhz":2471.7,"clock_spread":0.088,"cycles":59.70},{"kb":16384,"ns":176.991,"core_mhz":3148.2,"clock_spread":0.361,"cycles":557.20},{"kb":65536,"ns":251.494,"core_mhz":3716.9,"clock_spread":0.001,"cycles":934.78}]},"insn_mix":{"unit":"ns_per_op","estimator":"min_of_8","add":0.2840,"mul":0.8056,"fadd":3.8272,"fmul":3.8128,"fdiv":5.6016}}
+SW-END-RUN-3 rc=0
+SW-BEGIN-WITNESSD
+nr--------  1 0 0 0 1970-01-01 00:00 /dev/silicon-witness
+SW-BEGIN-SERVED
+{"tool":"silicon-witness","version":"0.5.0","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.203,"successive_diff_us":26.257,"lateness":{"unit":"us","median":202.992,"p99":370.560,"max":3044.016,"mean":215.445,"cv":0.411721}},"insn_jitter":{"spikes_over_10x_median":10,"block":{"unit":"ns","median":7568.000,"p99":15200.000,"max":182912.000,"mean":7933.154,"cv":0.355134}},"clock_drift":{"mean_ppm":91.659,"sd_ppm":138.152},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.642,"core_mhz":2362.1,"clock_spread":0.001,"cycles":10.96},{"kb":16,"ns":4.654,"core_mhz":2355.0,"clock_spread":0.006,"cycles":10.96},{"kb":32,"ns":4.906,"core_mhz":2360.3,"clock_spread":0.001,"cycles":11.58},{"kb":64,"ns":7.082,"core_mhz":2361.6,"clock_spread":0.000,"cycles":16.72},{"kb":256,"ns":8.644,"core_mhz":2347.9,"clock_spread":0.000,"cycles":20.29},{"kb":512,"ns":8.941,"core_mhz":2361.6,"clock_spread":0.000,"cycles":21.11},{"kb":1024,"ns":11.250,"core_mhz":2360.3,"clock_spread":0.001,"cycles":26.55},{"kb":4096,"ns":25.497,"core_mhz":2430.1,"clock_spread":0.057,"cycles":61.96},{"kb":16384,"ns":187.960,"core_mhz":3116.4,"clock_spread":0.383,"cycles":585.75},{"kb":65536,"ns":249.848,"core_mhz":3709.2,"clock_spread":0.000,"cycles":926.74}]},"insn_mix":{"unit":"ns_per_op","estimator":"min_of_8","add":0.2832,"mul":0.8056,"fadd":3.8408,"fmul":3.8240,"fdiv":5.6160}}
+SW-END-SERVED rc=0
+SW-BEGIN-SERVED2
+{"tool":"silicon-witness","version":"0.5.0","cycles_per_sec":62500000,"cpus":4,"cpu_brand":"","hypervisor":{"cpuid_bit":-1,"vendor":""},"vm_nics":[],"timer_jitter":{"period_us":1000,"tick_ns":1000000,"rt_priority":63,"median_late_in_ticks":0.651,"successive_diff_us":25.625,"lateness":{"unit":"us","median":650.832,"p99":796.112,"max":1094.432,"mean":657.919,"cv":0.075708}},"insn_jitter":{"spikes_over_10x_median":6,"block":{"unit":"ns","median":7568.000,"p99":15664.000,"max":129088.000,"mean":8327.547,"cv":0.345014}},"clock_drift":{"mean_ppm":112.825,"sd_ppm":142.914},"cache_tone":{"unit":"ns_per_access","estimator":"min_of_8","points":[{"kb":4,"ns":4.644,"core_mhz":2324.9,"clock_spread":0.031,"cycles":10.80},{"kb":16,"ns":4.653,"core_mhz":2361.2,"clock_spread":0.002,"cycles":10.99},{"kb":32,"ns":5.354,"core_mhz":2324.4,"clock_spread":0.031,"cycles":12.45},{"kb":64,"ns":7.291,"core_mhz":2361.2,"clock_spread":0.001,"cycles":17.21},{"kb":256,"ns":8.651,"core_mhz":2361.6,"clock_spread":0.000,"cycles":20.43},{"kb":512,"ns":8.873,"core_mhz":2355.8,"clock_spread":0.006,"cycles":20.90},{"kb":1024,"ns":102.630,"core_mhz":3024.7,"clock_spread":0.438,"cycles":310.42},{"kb":4096,"ns":176.693,"core_mhz":3715.8,"clock_spread":0.001,"cycles":656.56},{"kb":16384,"ns":261.453,"core_mhz":3703.7,"clock_spread":0.005,"cycles":968.35},{"kb":65536,"ns":278.752,"core_mhz":3701.5,"clock_spread":0.005,"cycles":1031.81}]},"insn_mix":{"unit":"ns_per_op","estimator":"min_of_8","add":0.2832,"mul":0.8040,"fadd":3.8984,"fmul":3.7984,"fdiv":5.6136}}
+SW-END-SERVED2 rc=0
+witnessd: serving /dev/silicon-witness
+witnessd: measured for pid 61446: 36.598..48.281 s (ok)
+witnessd: measured for pid 69638: 48.310..63.795 s (ok)
+SW-END-WITNESSD
+SW-ALL-DONE
+# 
